@@ -1,0 +1,29 @@
+{
+  "project_info": {
+    "project_number": "508522755467",
+    "project_id": "fir-a0ba1",
+    "storage_bucket": "fir-a0ba1.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:508522755467:android:5025d6b97a55ab22dc6b8e",
+        "android_client_info": {
+          "package_name": "com.example.praktikum11"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyAwhqia9yNAme8AhP2AgyYEIH8-ZM4Tt54"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
