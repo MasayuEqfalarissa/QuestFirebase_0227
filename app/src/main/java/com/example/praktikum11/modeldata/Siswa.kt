@@ -16,3 +16,8 @@ data class DetailSiswa(
 
 fun DetailSiswa.toSiswa(): Siswa = Siswa(id, nama, alamat,telepon)
 fun Siswa.toDetailSiswa(): DetailSiswa = DetailSiswa(id, nama, alamat,telepon)
+
+data class UIStateSiswa(
+    val detailSiswa: DetailSiswa = DetailSiswa(),
+    val isEntryValid: Boolean = false
+)
