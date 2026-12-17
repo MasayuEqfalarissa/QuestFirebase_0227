@@ -5,25 +5,22 @@ import com.google.firebase.firestore.FirebaseFirestore
 import kotlinx.coroutines.tasks.await
 
 interface RepositorySiswa {
-    suspend fun getDatassiswa(): List<Siswa>
+    suspend fun getDataSiswa(): List<Siswa>
 
     suspend fun postDataSiswa(siswa: Siswa)
-
-    suspend fun getDatassiswa(id: Long): Siswa?
 
     suspend fun getSatuSiswa(id: Long): Siswa?
 
     suspend fun editSatuSiswa(id: Long, siswa: Siswa)
 
     suspend fun hapusSatuSiswa(id: Long)
-
 }
 
 class FirebaseRepositorySiswa : RepositorySiswa {
     private val db = FirebaseFirestore.getInstance()
     private val collection = db.collection("siswa")
 
-    override suspend fun getDatassiswa(): List<Siswa> {
+    override suspend fun getDataSiswa(): List<Siswa> {
         return try {
             collection.get().await().documents.map { doc ->
                 Siswa(
@@ -78,6 +75,7 @@ class FirebaseRepositorySiswa : RepositorySiswa {
             )
         ).await()
     }
+
     override suspend fun hapusSatuSiswa(id: Long) {
         val docQuery = collection.whereEqualTo("id", id).get().await()
         val docId = docQuery.documents.firstOrNull()?.id ?: return
