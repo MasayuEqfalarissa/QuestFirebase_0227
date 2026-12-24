@@ -48,6 +48,7 @@ dependencies {
     implementation("androidx.compose.material:material-icons-core")
     //firebase
     implementation(platform(libs.firebase.bom))
+    implementation(libs.androidx.lifecycle.viewmodel.savedstate)
     implementation(libs.androidx.material3)
     implementation(libs.firebase.analytics)
     implementation(libs.firebase.firestore)
